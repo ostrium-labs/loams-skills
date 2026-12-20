@@ -13,7 +13,7 @@ authors = ["Example Company"]
 anyhow = "1"
 actix-web = "4"
 buffa = "0.9"
-connectrpc = { version = "0.9.1", default-features = false, features = ["client"] }
+connectrpc = { version = "0.10.0", default-features = false, features = ["client"] }
 dotenvy = "0.15"
 loams = { version = "0.1.1", default-features = false }
 serde = { version = "1", features = ["derive"] }
